@@ -6,18 +6,14 @@
 
     <script>
   function loan() {
-    
+  let a = document.getElementByID("PV").value;
+  let b = document.getElementById("n").value;
+  let c = document.getElementBYId("r").value;
+  let P = ((r/100/12) * PV) / (1-(1+(r/100/12))**-(n*12));
 
-  let a = document.getElementById("fn").value;
-  let b = document.getElementById("sn").value;
-  //let c = Number(a) * Number(b);
-  document.getElementById("ans").innerHTML = c;
+  
     
-  //let P = document.getElementById("tn").value;
-  //let P = ((r/100/12) * PV) / (1-(1+(r/100/12))**-(n*12));
-  //let P = Number(a) + Number(b);
- //document.getElementById("ans").innerHTML = P;
-   }
+  
 
   function sub() {
   let a = document.getElementById("fn").value;
@@ -37,9 +33,9 @@
 <h3>Welcome to my Calculator !</h3>
 
 <p>
-  <input id="fn"> <br>Payment Value--Amount you wish to borrow
-  <input id="sn"> <br>Years
-  <input id="tn"> <br>% -- Annual interest rate
+  <input id="PV"> <br>Payment Value--Amount you wish to borrow
+  <input id="n"> <br>Years
+  <input id="r"> <br>% -- Annual interest rate
 <button onclick="loan()"> Calculate the Monthly Payment </button>
   
 <button onclick="sub()"> - </button>
