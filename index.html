@@ -10,6 +10,7 @@
 
   let a = document.getElementById("fn").value;
   let b = document.getElementById("sn").value;
+  let P = document.getElementById("tn").value;
   let P = ((r/100/12) * PV) / (1-(1+(r/100/12))**-(n*12));
   let P = Number(a) + Number(b);
   document.getElementById("ans").innerHTML = P;
@@ -32,9 +33,11 @@
   
 <h3>Welcome to my Calculator !</h3>
 
-<p>First number? <input id="fn"> <br>
-  Second number? <input id="sn"> <br>
-<button onclick="loan()">  </button>
+<p> <input id="fn"> <br> Payment Value--Amount you wish to borrow
+   <input id="sn"> <br> Years
+   <input id="tn"> <br> % -- Annual interest rate
+<button onclick="loan()"> ((r/100/12) * PV) / (1-(1+(r/100/12))**-(n*12)); </button>
+  
 <button onclick="sub()"> - </button>
 
   
