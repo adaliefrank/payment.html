@@ -10,44 +10,34 @@
   let r = Number(document.getElementById("r").value);
     
   let P = ((r/100/12) * PV) / (1-(1+(r/100/12))**-(n*12));
-  document.getElementById("ans").innerHTML = "$" + P.toFixed(2);
+   document.getElementById("ans").innerHTML = 
+    "If you take out a $" + PV + 
+    "loan for" + n + "years at"
+    + r + 
+    "% interest, your monthly payment will be: $" + 
+    P.toFixed(2);
   }
     
   
-    
-  
-
-  
-      
      
       
-    </script>
-
-  </head>
-<body>
-
-  
-
-<p>
+    
   <input id="PV"> Payment Value--Amount you wish to borrow <br>
   <input id="n"> Years <br>
   <input id="r"> %-- Annual Interest rate<br>
 <button onclick="loan()"> Calculate the Monthly Payment </button>
   
-
-
+      }
+    </script>
   
-</p>
-  <p>
 
-    document.getElementById("ans").innerHTML = "If you take out a $" + PV + "loan for" + n + "years at" + r + "% interest, your monthly payment will be: $" + P.toFixed(2);
+
+   
+    
 
 
  
  
-
-
-
   
 </body>
 </html>
